@@ -11,7 +11,7 @@ const App = () => {
   const [value, setValue] = useState('')
   const [rates, setRates] = useState({})
   const [currency, setCurrency] = useState(null)
-
+                      
   useEffect(() => {
     console.log('effect run, currency is now', currency)
 
