@@ -9,10 +9,15 @@
   "scripts": {
     "start": "node index.js",
     "dev": "node --watch index.js",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build:ui": "npm --prefix ../../part1/part2-notes-frontend-part2-1/part2-notes-frontend-part2-1 run build && shx rm -rf dist && shx cp -r ../../part1/part2-notes-frontend-part2-1/part2-notes-frontend-part2-1/dist ."
+    
   },
   "dependencies": {
     "cors": "^2.8.6",
     "express": "^5.3.0"
+  },
+  "devDependencies": {
+    "shx": "^0.4.0"
   }
 }
